@@ -1,0 +1,105 @@
+*** Block elements can become inline by defining a specific width for them and inline elements can become block by defining 100% width for them ***
+
+
+*** We make a clickable image looking link by using the <img> </img> tag in the middle of an <a></a> tag.***
+
+
+***Videos have an embed code that can be used to link them in website in a way that it shows them through the linked websites player.***
+
+*** CSS can be used in the ways, Inline within the first tag, internal within an <style> </style>  tag  in the <head> </head> tag or External using the link rel ="stylesheet" type ="text/css" href= "style.css" >
+.***
+
+*** When we want to specifically  define an element of a class in CSS we do it like this: 
+
+elementname {property:value}
+
+elementname.classname {... =...;} 
+
+.classname {...=...}
+.classname selectortag {...=...}
+
+and when we wanna define using id we do it like this:
+
+#idname { property : value ;}
+
+***
+
+*** It's important to keep in mind that id has more priority than class ***
+
+*** When someone tells us to make an element with 300x 100 px width and height for example they mean the entire box without margin ***
+
+*** We can add secondary classes by simply adding the secondary class after the first one and a space.
+e.g1: class = " First Secondary" ***
+
+
+
+*** Padding will affect the box width and height.***
+
+*** The sum of all the paddings, margins and width and height and border is known as box model.***
+
+*** Since padding affects width and height we use the 
+box-sizing : border-box to make it unaffected by padding. ***
+
+******* WOFF,WOFF2 and EOT are the font format used for html documents******* 
+
+******* Font family is the font name. Font base is the boldness and stuff like that.*******
+
+******* We read fonts from project so that everyone will be able to see them as we want*******
+
+******* Existence on CDN means a files is available on many servers. Using CDN fonts can make things faster. CDN fonts can be attached to HTML using their <link> or attached to the CSS file using the @import link (Both tasks do the same thing at the end and add it to the styles eventually).*******
+
+*** Text 5-19 (till the MIDDLE OF THIS VIDEO THEN JUMPED TO 7-2 
+=================================================================================================================================================== start of 7-2
+
+***** By defining attributes for the body tag we can affect the entirety of the page *******
+
+*** Use the height of the picture for the background pic in headers***4
+
+******* somethings about shortenning and summarised code writing at the end of the 7th video*******
+==================================================
+
+Jump from mid video 7 (jameCSS) to video 9
+
+
+video 10
+
+Selector: PsuedoClass: Used to make style interactive/event driven.
+
+We can have multiple back to back values for the filter attribute before puting the terminating semicolon.
+
+When  we want to address a variable as the value of a selector we do it by calling the function var with the variable as its argument.
+
+
+
+
+Jump to responsive.
+
+
+We use 1200 for the width of our main container and
+then divide it to 12 (relative/percentage) columns.
+
+we use the following naming convention for responsive classes: 
+
+col-xs-1
+
+col-devicesize-numberofthe12columnsutilized.
+
+We put the column definition as the expressions of the @media condition so that they'll only be applied if the condition is met.
+
+In order to have a responsive website we first set the width and height of the parent element and then define the width and height of each individual element in the row element.
+
+
+We could use the media queries to "hidden" elements with a specific class in lower widths
+
+******* Class has higher priority than tag in css *******
+
+
+*********************** The elements/selectors with more specificity (are more specific in delcaration) are processed last( They overried the less specific ones)***********************************
+
+
+***************************In VS code while linking  / would mean the root folder (WHICH IS THE FOLDER YOU SELECT WHEN OPENING THE EDITOR) while in desktop it means the relative location from the file itself************
+
+
+************PADDING CAN FUCK THINGS UP AND PREVENT ELEMENTS BENEATH FROM USING FULL LENGTH*******
+
+************* We can creat a manual overlay effect by position absolute/relative where

@@ -1,0 +1,11 @@
+doc.getElementById("id"):Method of doc.Gets the elment by id, returning the element as obj.
+
+.innerHTML: obj Attribute of HTML element that holds the value inside its tags, If we assign value to this it will replace the former one completely.
+
+doc.write("TEXT"): Method that writes the text. If its used after the rendering it would clear the doc and then write the tex!
+
+window.alert("TEXT"): Used to give alert to a window.
+
+var: Keyword used to define var
+
+ onclick: Is an HTML attribute within which functions could be callled.

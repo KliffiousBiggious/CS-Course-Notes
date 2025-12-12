@@ -1,0 +1,45 @@
+package: A folder used for the management of calsses.1-5
+
+String: Used to hold strings.1-5
+
+this.variable name: The variable with this name that is in the current class (NOT the local variable with the same name).1-6
+
+ClName ObjName = new ClName(); :
+This is how we create objects of classes in java, if the said class has a constractor innitialization of the constractor parameters in the parantheses like (p1:sdds, p2:sdad , ...) will be mandatory.1-6
+
+access modifier class ClassName extends InheritingClassName{ ...} : Inherits the contents of the inheritingclassname and puts it within the ClassName.1-7
+
+import: Used to address the directory of java files that include the other classes.
+1-7
+Access Modifier: 1-7
+
+@Override: Allows us to redefine the same method to do a different task in a subclass.
+(We redefine after the @Override)
+It's important for the arguments to be the same in the both overriding and the parent class method.
+
+
+
+
+
+
+
+final: A type of method that can't be overrided in the child classes.It's basically const but also for function definitions
+
+static: Methods of this type cannot be overrided
+ keyword.1-8
+
+final : Used after exist
+
+abstract: The keyword comes after the access modifiers.  We use it to declare abstract methods that are later defined within each subclass.(We dont need the abstract keyword while defining them)
+
+
+public abstract class classname extends classname2: Inherits class nam 2s stuff.
+
+implements: It's  the equivalent  of extends for when we are inheriting an interface in a class.
+
+final: Is basically const. final type classes cannot be  inherited/extended. while final type methods cant be overrided.
+
+static: makes the variable/methods known (meaning we can access them without instantiation and  straight).
+
+Datatype [] arrayname = { value,value,value}
+or Datatype [] arrayname = new arrayname[size]: Used to define arrays.

@@ -1,0 +1,244 @@
+selector  { property : value ;} : How
+CSS is defined. It's  important to
+know that some properties  won't
+work for certain elements.
+
+* { property : value; } : Special selector used to define one value for all of the selector's property.
+
+  color : orange; : Used to define color.
+
+  font-size : 20px; : Used to define color.
+
+  background-color : orange : Used to
+  define background color.
+
+  border: 3px solid red : Used to define a
+  border with in order, width ,type qnd color.
+
+  padding : 10px : Distance of the child
+  element from the parent element.
+
+  padding : 10px 12px 13px 14px : Used to define padding in
+  a clock wise manner from top to right down and left.
+  border-radius : 10% : Used to make it circular.
+  color : orange : Used to define color.
+  margin : 40px : Used to make element away from the area.
+  margin : 40px 30px 20px 19px : Used to define margin of
+  the main box/parent element from the sides.
+
+  box-sizing : border-box :  Used to define a
+  constant width and height that's  not
+  affected by padding.
+
+  text-align : right : Used to define wether text should be
+  aligned from right to left or left to right.
+
+  text-align : justify : Used to stretch text to the corners and
+  fill the free space.
+
+  line-height : 10 px : Used to define space between lines. Try
+  to use the fontsize multiplied by 1.6 for line height.
+
+  text-decoration : none : Used to remove the underline from
+  link.
+
+  text-decoration : underline : Puts line under it.
+
+  text-decoration : overline : Puts line on it.
+  
+  text-decoration : line-thorugh : Puts line on it.
+  
+  text-transform : capitilize : Makes the first letter of each
+  word big.
+
+  text-transform : lowercase : Makes all the letters lower case.
+
+  text-transform : uppercase : Makes all the letters upper
+  case.
+
+  text-indent : 50 px : Indents only the first line of text for the
+  mentioned pixels.
+
+   letter-spacing: 10px; : Self explanatory.
+
+  word-spacing : 10px : Self explanatory.
+
+  text-shadow: 5px 5px 5px green : Used for giving shadow to
+  text.
+
+  white-space : nowrap : Will print the line straight without
+  breaking it based on width and height.
+
+  overflow: auto : Lets it decide how to handle the text.
+  Usually adds scroller if text is over flowing
+
+  overflow : hidden : Hides the stuff when they go out of the
+  width and height.
+
+    text-overflow : ellipsis : Turnes the extra text to ... if the
+    overflow is on hidden.
+
+  word-wrap : break-word : Breaks the word based on width
+  when it's too long.
+
+  word-break : break-all : forcibly shoves words in each line to makes it justified but instead of stretching the text it achieves it thru breaking the words.
+
+writing mode : horizontal-tb : Makes the text horizontal.
+
+writing mode : vertical-lr : Makes the text vertical.
+@font-face{} : Used to define our own font from external
+ source
+      font-family: "CustomNameForLaterUse": Used to define
+      name for font.
+     src: url(): Used to give th url of the font.
+      
+font-style: itallic: Used to give style to font.
+font-weight: bold : Used to make it bold, etc.
+font-size: Used to define the size.
+font-stretch: Used to make it wider probably.
+font-variant: Small,capital,etc.
+
+vertical-align: bottom:
+vertical-align : middle : 
+vertical-align: top :
+vertical-align: 10px: Used to vertically adjust the alignment.
+  5th video FULL.
+
+
+Jumped to the 7th video in the CSS Jame
+
+
+  background-image: url() : Used to give the address of a
+  directory.
+
+  background-repeat: no-repeat
+  background-repeat: repeat-x
+  background-repeat: repeat-y
+  background-position:  right
+  background-position:  left
+  background-position:  top
+  background-position:  bottom
+  background-position:  top right
+  background-position:  bottom right
+  background-size:  cover: Shrinks it to fit.
+  background-attachment: fixed : Caused the scrolls to affect  
+  the background.
+  background-clip: border-box :
+  background-clip: padding-box :
+  background-clip: content-box :
+ font: style weight size family : Another way to set font.
+ list-style: none
+ list-style-type: circle
+ list-style-image: url(image)
+ list-style-image: square outside/inside url(image)
+ display: inline 
+ display: inline-block
+ display: block
+ display: none  :  The element doesn't show up.
+ visibility: hidden : The element doesn't show up but the
+ empty space is there.
+selector:hover : When you hover on it the change happens.
+selector:active : When we hold select button on the element.
+selector:focus : Mostly used for input when we click on the input and it's on basically.
+outline: The  outer border of the border selector.
+selector: visited : Means when it has been visited.
+outline: none: Outer border of boerder(it comes on top of it)
+position: relative : Needs to be this way for the animations to work correctly. (Probably causes it to react to the size of the child elements and get influence from them)
+
+position:absolute : Causes the child element to consider top,bottom,right and left selectors which affect how much distance it has from the sides of the parent element.
+
+position:fixed: stays on the same place regardless of scrolling.
+
+position:sticky: Makes floating box easier.
+
+min-width: Used for defining a minimum that can later be increased as the normal width and height is a constant which cannot be changed.
+
+box-shadow: xpx ypx blur% color.
+
+border-radius: val1px val2px val3px val4px: Each value determines the roundness of a vertex beginning from the top left in clockwise order.
+
+border-radius: val1px val2px : If there will be only 2 values then the first value will determine the roundness of the top left and bottom right(the facing vertex) and the second value will determine the roundness of the top right and bottm left vertex.
+
+!imoportant: When it comes before closing a CSS property it means PRIORITIZE this property OVER WHATEVER THE FUCK ELSE MIGHT BE OF HIGHER PRIORITY.
+
+******* Psuedoclasses*******
+
+selector:first-child : In every occurance where the selector is the first child the values are set.
+
+selector:first-of-type: The first occurence of the selector type has it's property and values set.
+
+selector: not(selector2): In selector1 apply these value-properties to every selector except the selector2.
+
+_____________13-31
+
+
+
+
+
+
+
+
+background-image : linear-gradient (to right,starting color,ending color) : Used to define gradient as background picture.
+       
+          linear-gradient (to right/to left/to top
+          /to bottom/50deg,starting
+          color,ending
+          color) :
+         This function can be used to define a
+         gradient color  of corse there is
+         no limit for colors.
+
+         Repeating-linear-gradient: (color
+         percentage ,color percentage ,color
+         percentage) : If there's  only
+        percentage  after the final color then it
+       will repeat the gradient based on that
+       percent ratio to the height or with of
+       the width and height.
+
+       Radial-gradient (circle,color percentage
+       ,color percentage ,color percentage):
+       Draws radius from within left to right
+       based on the percentage.
+
+
+background : Is pretty much close to background color attribute.
+
+
+
+
+  opacity: 0.4; 
+   filter: blur(2px); range is whole number of pixels 
+   filter: brightness(0.6); Range is whole numbers  
+   filter: contrast(100%); Range is wehole percentages and is 100 % by default 
+filter: grayscale(40%); Range is whole percentages starting from 0 to 100 
+ filter: hue-rotate(deg); from 0 to infinity deg 
+filter: invert(0%); Uses pecentage to negative the pic  
+ filter: opacity(70%); Percentage to define opacity 
+ filter: saturate(6); defines saturation 
+ filter: sepia(100%); between brown and noormal filter does affect the saturation 
+filter: drop-shadow(4px 2px 6px) puts shadow for filter 
+
+:root { ---VariableName: Value;}
+: Used to define variables.(#define preprocessor in C)
+
+@import "address/file"  / @import url("address"):
+Basically C's #include.
+
+@charset "UTF-8" : Makes the doc use the charset to show special characters correctly.
+
+
+
+
+
+float: right left bottom top : Used to put picture on a place.
+
+
+jump to responsive.
+
+@media not|only mediatype and:only|not (feature)
+{
+
+element/.class{}
+
+}: change the property under the condition.

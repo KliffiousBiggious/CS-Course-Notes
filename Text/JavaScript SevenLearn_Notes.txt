@@ -1,0 +1,5 @@
+******** We usually write JS code in html right before closing the body tag*******
+
+******* We could write JS in a file and then link it by giving the dir to the script tag in its src attribute.*******
+
+******** Certain methods such as .write() would clear the code before them when used after the rendering of the doc.*******

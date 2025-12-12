@@ -1,0 +1,538 @@
+<!-- Comment --> : Comment.
+(Hotkey ctrl + / to turn highlighted text into
+Comment)
+
+<!DOCTYPE html> : Specifies the document type.
+
+  <html> </html> : Root of HTML document.
+
+   lang = "en", lang = "fa" : An attribute of
+   the  <html> root, used to define
+   language.
+
+   dir = "ltr" , dir = "rtl" : An attribute used for
+   defining the direction of the text.
+
+     <head> </head> : Used for the head of 
+       the document. We also link the CSS
+       files, JS files and etc over here.
+
+       <meta> : A meta tag.
+
+          charset = "UTF-8" : An attribute of the  <meta>tag that
+           is used so the
+           special characters will show up
+           correctly.
+ 
+           name = "viewport"
+           content = "width=device-width,
+           initial-scale=1.0" : It doesn't allow
+           you to  to zoom in and causes the
+           doc to show with the devices width
+           and height.
+
+     
+       <title> </title> : The title of browser tab.
+
+     <body> </body> : Here we put the Items
+      in our website.
+
+       <p> </p> : Is a block tag used to define
+       a paragraph.
+    
+       <h> </h> :Is a block tag it can be from
+       h1 to h3 we use it to show the priority
+       and size of the heading.
+
+       <div> </div> : A block tag used to
+       define a separated section of code.
+
+       <span> </span> : Basically  an Inline
+       version of <p> </p>.
+
+       <strong> </strong> : Bold and more
+       important than paragraph and BO but
+       NOT IMPORTANT AS Heading in SEO.
+
+       id = "ANameByChoice" : An attribute
+       used for giving a name to some
+       element.
+  
+       class = "ADefinedClass":
+
+       <a href= "LinkAddress"> string </a> :
+       Used to give a link address.
+
+          target = "_blank" : Causes the link to
+          open in a new blank tab.
+
+       <hr> : Used to define a horizontal line.
+
+       <br> : Used to break paragrapgh. Go to
+       the next line.
+
+       <ul> </ul> : Is a block tag used to
+       create a list with bullet points.
+
+          <li> </li> : Used to define an item for 
+          a <ul> type of menu/list.
+
+
+       <ol> Orderlist </ol> : Same as ul
+       basically but this one creates lists with
+       1,2,3,4 rather than bullet points.
+        
+       <b> Makes Shit Bold </b> : Self explana
+       atory DOESN'T affect SEO.
+
+
+       <i> Makes Shit itallic</i> : Self explana
+       tory DOESN'T affect SEO.
+
+       
+       <em> Emphasizes Shit </em> :
+       Important as <strong> </strong> in SEO
+       but itallic.
+
+
+       <small> text </small> : Makes any text
+       just as small as it can possibly get in 
+       HTML. We can use it in other tags.
+       DOESN'T affect SEO.
+
+       <mark>Text</mark> : Highlights the
+       word. DOESN'T affect SEO.
+
+       <del> Text <del> : Crosses a line on the
+       Text. DOESN'T affect SEO.
+
+       <ins> Text </ins> : Puts a text under the
+       Text.
+
+       <sub> Text </sub> : Brings the Text
+       down a little bit.
+
+
+       <sup> Text </sup> : Brings Text up a
+       little bit.
+
+
+       <q> Quote </q> : Used for quoting. It's
+       an inline tag
+
+       <blockquote> Text </blockquote> :
+       Used for an indented quote
+       <q> </q>.
+
+       <abbr title = "Summary" >Full</abbr> :
+       Shows the summary for the full text
+       When it's hovered on.
+
+       <address> Text </address> : Used to
+       give little detailed info like name and
+       support gmail adress.
+
+       <cite> Text </cite> : Makes Text itallic
+       used to write the name of a creation
+       book/content.
+
+
+       <img src = "Address"
+       alt "Alternate sth" > : Links an Image.
+
+         usemap = "#smname" : An attribute of
+         of the img element that can later be 
+         used by the map element.
+
+       <bdo dir = "ltr" /dir = "rtl"> Text </bdo> :
+       Used to change the direction, has
+       different effects depending on the
+       language.
+
+       <table> </table> : Creates a table
+       and is used mostly in
+       dashboards. SEO can't really.
+       understand or makes. sense out of it.
+       It'spretty heavy. It's not recommended
+       to use it in the page itself.
+         
+         <thead> </thead> : We put the things,
+         Row, etc that are NOT going to
+         change.
+
+           <caption> Caption </caption> : Used
+           to give a header/subject/name to
+           picture/table/etc.
+
+
+         <tbody> </tbody> : Used to contain
+         the rest and middle rows that are not
+         header or footer.
+
+         <tfoot> </tfoot> : Used to define the
+         footer part of the table.
+
+           <tr> </tr> : Used tp define a table
+           row.
+
+             <th>Header</th> : Used to define
+             table header.
+
+             <td>Data</td> : Use to give data to
+             the next row.
+
+       
+       <map> </map> : Used for mapping
+       parts of a picture to other websites,
+       links,etc.
+
+         name = "The value" : With
+         this attribute we link the picture we
+         wanna map by setting it's usemap
+         value (Minus it's #) as the value.
+
+
+         <area> : Used for giving the link to
+         an area of the map.
+
+           shape = "circle" : Used to define a 
+           circular piece within the picture.
+
+           shape = "default" :
+
+           shape = "poly" : Used to define a
+           polygonal shape.
+
+           shape = "rect" : Used tp define a
+           rectangular shape
+
+           coords = " " :
+           
+           For shape = "circle": 
+          
+           It'll take "the distance value from the
+           Left of the picture, the distance
+           value from top to bottom, the radios 
+           value" 
+
+           For shape = "default" :
+
+
+
+
+
+           For shape = "poly" :
+
+
+
+
+
+           For shape = "rect" :
+
+           It'll take "the distance value from left,
+           the distance value from the top, the
+           width, the height".
+
+           href = "link" : Used to give a link to the
+           defined shape and coord.
+
+           
+           alt = "Alt" : Used to give an alt to the
+           specified shape and coord.
+
+       
+
+       <iframe> </iframe> : Used to show
+       another website on our page in a little 
+       frame. NOT ADVISED because SEO 
+       doesn't know how to make sense of it.
+
+         src = "URL" : Used to link the website.
+
+         frameborder = "0 " : Used to give a
+         frameborder. We can define the
+         border using the value
+
+
+       <pre>
+       Text 
+       Text
+       </pre> :
+       Shows the text as it is with it's 
+       indents, breaks and whitespaces.
+
+       
+       <code> CODE </code> : Used to show 
+       code in a code like font.
+
+       <samp> Text </samp> : Shows Text in 
+       an old simple computer like manner.
+
+       <kbd> Keyboard Key </kbd> :
+       Basically <samp> </samp> tag but
+       used only to show keys or
+       combinations of keys.
+
+       <s> Text </s> : Draws line on text.
+
+       <video src = "VideoAddress"
+       controls > Text </video> : We use it to
+       put a video on the website. The src
+       attribute is used for linking the source
+       while the controls attribute is used to
+       give it the player controls and it's kinda
+       necessary.
+
+         width = "50%" ,  width " 600px" : Used
+         to determine the width of video.
+         (Percentage is for thee parent
+         element)
+
+        
+         height = " 50%" , height = "900px" :
+         Used to determine the height.
+         (Percentage is for the parent element)
+
+         autoplay : Causes it to autoplay.
+
+         loop : Video keeps starting from the
+         beginning.
+
+         <source src = " ../video.mp4"> :
+         <source src = "../audio.mp3"> :
+         Weuse these tags in video so that 
+         when
+         the first video or audio was
+         unavailable the other one would show
+         up.
+
+       <noscript> Message </noscript> :
+       Used to give an error message inside a
+       <div> </div> to show a warning for
+       when java script is not turned on.
+
+       <form> </form> : Used to define a form
+
+         action = " " : Used by the backend devs
+         to give the address of the other page
+         in which the data processing is done.
+
+         method = " "  : How should the data
+         be send.
+
+         enctype = " " : Define whether folks
+         can give file input or not.
+        
+         enctype = "multipart/form-data" :
+         Allows for files to be inputed.
+         
+         id = "Name" : Self explanatory.
+
+         <label>Name of Input </label> :  Used
+         to give a name to the input.
+
+           for = " id of input" : links the label to
+           the input. Clicks on the label will
+           cause it to focus on the input field.
+
+             <input> : Used to get input
+             from field.
+
+               type = "text" : Defines the text field
+               behavior.
+
+                 pattern = "[a-z] {1,15}" : Used to
+                 define necessary  range.
+
+                 required : Forces the user to fill
+                 the field.
+
+                 readonly : Makes it only readable.
+
+                 
+
+                 title = " UserName should only
+                 contain lowercase " : Used to
+                 show hint/warning.
+                 
+                 placeholder = " " : Gives a
+                 shadowy hint on what you should
+                 write.
+
+                 value = " " : Gives a default value.
+
+                 disabled : Used to make the field
+                 disabled.
+
+                 autocomplete = "on" :
+                 Autocomplete.
+
+                 autofocus : Automatically
+                 focuses on it.
+        
+                 maxlength = "100" : Limits
+                 maximum length (DOES'T let you
+                 type more).
+
+                 minlength = "2" : Defines
+                 minimum character number.
+
+                 max = "5" : Says the minimmum
+                 number of charcters the input
+                 should have. 
+
+                 min = "5" : Defines maximum
+                 character number.
+
+               type = "radio" : Defines the round
+               checkable input behavior.
+
+                 checked : Used to make it
+                 checked by default.
+
+               type = "checkbox" : Defines the
+               rectangle checkbox behavior.
+
+                 checked : Used to make it
+                 checked by default.
+
+               type = " button" : Used to just
+               define a button.
+
+                 value = "Button Name" : Used to
+                 give a name to the button.
+
+               type = "submit" :  A button that
+               submits.
+
+                 value = " Submit button Name" :
+                 Used to define the name of the 
+                 button.
+
+               type = "reset" : Resets the content
+               of the field to it's default.
+
+                 value = "Reset button Name" :
+                 Used to define the name of the 
+                 button.
+
+               type = "color" : Takes color. It was
+               introduced in the HTML5.
+
+               type = "date" : Gives the ability to
+               define date. HTML5
+
+               type = "datetime-local" : Used to
+               define local date. HTML5
+
+               type = "email" : Used tp give email
+               address will give error if it's not
+               email.
+
+               type = "hidden" : Used to hide input.
+
+               type = "image" : Used to give
+               image.
+
+                 alt = "Alt text" : Shows alt text.
+
+               type = "month" : Use to only give
+               month. HTML5
+
+               type = "range" : Use to define
+               range input. HTML5
+
+               type = "search" : Used to search.
+
+               type = "tel" : Used to give a phone
+               number.
+
+               type = "time" : Used to show time.
+
+               type = "password" : Used to get
+               password.
+
+               type = "url" : Used to get URL.
+
+               type = "week" : Used tp get week.
+
+               type = "file" : Used to input file.
+               Needs enctype = "multipart/form
+               data" in the form tag to get files.
+
+                 accept = "image/*" : Used to
+                 make file extension unlimited.
+
+                 accept = "image/jpg" : Used to
+                 say only input this specified
+                 extension
+              
+               name = " " : Used to define action
+               for the input by the backend team.
+
+               <button>Button Name </button> :
+               Used to define a button.
+
+                 type = "reset" : Resets.
+
+                 type = "submit" : Submits.
+
+       <section> </section> : A block tag as
+       a replacement for <div> </div>. SEO
+       understands it.
+
+       <nav> </nav> : A block tag used to
+       define themenu in the nav, SEO
+       understands it.
+
+       <aside> </aside> : Used to define a
+       sidebar. SEO understands it.
+
+       <header> </header> : Used to define a
+       header. SEO understands it.
+
+       <footer> </footer> : Used to define
+       footer. SEO understands it.               
+               
+       <main> </main> : The main part
+       content of the website that we want to
+       focus on should be pasted in between
+       main. SEO understands  it.
+
+       <figure> </figure> : Puts the images in
+       it. SEO understands  it.
+
+         <figcaption> </figcaption> : We put
+         the caption of that figure in it. SEO
+         understands it.
+
+       <article> </article> : Used to specify
+       articles. SEO understands it.
+
+       <details> </details> : Used to give a
+       Details drop down clickable text with a
+       little arrow next to it that if we click on
+       it, it will show the detailed text. SEO
+       understands it.
+
+         <summary>Summary</summary> :
+         Used to write a custom Summary text
+         instead of that Details button.
+
+
+
+       <time> </time> : We put time between
+       this. SEO understands  it.
+
+         datatime = " 2023-03-03 23: 20" :
+         Used to define time and date for text.
+
+
+         
+          3rd part CSS Beginning
+        
+       <link rel = "stylesheet" href = "sti.css"> :
+       Used to link Stylesheet.
+
+         class = "Name" : Used to define a 
+         CSS template for later use.

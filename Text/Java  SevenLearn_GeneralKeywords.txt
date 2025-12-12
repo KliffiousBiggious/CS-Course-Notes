@@ -1,0 +1,54 @@
+******* Primitive data types are written in small form while the non primitive types are written with the first letter capital.1-5
+*******
+******* Use camel case for variables and method and pascal case for classes.1-5*******
+
+******* A constractor method is a method with the name of its class that makes sure the variables that are in its parameter list 
+are innitialized.1-6*******
+
+******* Subclasses are classes that are inherited from the other one.1-7*******
+
+******* Constractors can also be inherited by subclasses but their name sensibly requires a change. That's where a super constractor call comes in handy. A super call basically calls the parent constractor within the constractor of the childclass.1-7*****
+
+
+******* Overriding methods can be achieved by using the method prototype and then defining the new body in it's overriding method in a subclass. The return type name and parameters have to be the same in overriding. We also can't have more limited access in the overriding methods only less limited access modifiers are allowed as our overriding methods require at least the same level of freedom as the overrided method.Static Methods can't be overrided*******
+****** In order for methods to be overloaded we have to have atleast an extra parameter in the similar method  or a parameter with a different  type or sequence.The return type does not matter****
+
+******** Overriding== We have a method that takes exactly the same arguments(calls the first method in it's body) + extra things in it's own body.********
+
+******* We can use alt+Enter while on the variable line to define getter and setter for the variable*******
+
+******* We can also use Alt+insert to add getter and setter for variables******
+
+
+******* Final type methods cannot be overrided*******
+
+
+******* Abstraction means the same methods acting differently based on the circumstances.*******
+
+******An abstract class contains prototypes for functions to be defined in the subclasses.When trying to create an object of an abstract class the abstract methods must be defined right after the constractor  in a block as well.******
+
+*******Interfaces are just abstract classes that are only prototypes.*******
+
+******* In interfaces access modifiers are public by default.******
+
+******* we use implements to inherit abstract classes
+*******
+
+****** Interface reasonably  can't  inherit (extend) a class but only extends an interface.******
+
+******* arrayname.fori is a good shortcut to create loop for array********
+
+
+
+******* Generic methods: Used when types are different but the method's action is the same.
+First we hage to define a type parameter like this. <TYPEPARAMETER1,TYPEPARAMETER2)
+the types that can be regarded as generic HAVE to be reference*******
+
+
+******* In order to define a generic class we have to define <TYPEPARAMETER> right after name*******
+
+******* Generic class instantiation:
+ClassName<RerefenceType> objname= new classname<>();
+********
+
+******** We can limit the typeparameter in class using <TYPEPARAMETER extends LIMITEDTOTYPE> notion.********
